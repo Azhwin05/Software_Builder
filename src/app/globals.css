@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+:root {
+  /* Design System: Calm Minimalist (Claude-inspired) */
+  
+  /* Palette - Neutral & Airy */
+  --bg-app: #F8F9FA;          /* Very light gray background */
+  --bg-panel: #FFFFFF;        /* Pure white panels */
+  
+  /* Borders */
+  --border-subtle: #E5E7EB;   /* Neutral 200 */
+  --border-active: #D1D5DB;   /* Neutral 300 */
+  
+  /* Text */
+  --text-primary: #111827;    /* Neutral 900 */
+  --text-secondary: #6B7280;  /* Neutral 500 */
+  --text-tertiary: #9CA3AF;   /* Neutral 400 */
+  
+  /* Accents */
+  --accent-primary: #3B82F6;  /* Calm Blue */
+  --accent-light: #EFF6FF;    /* Blue 50 */
+  
+  /* Fonts */
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+body {
+  background: var(--bg-app);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  line-height: 1.6;
+}
+
+/* Utilities */
+.panel-base {
+  background: var(--bg-panel);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px; /* Consistent rounded corners */
+}
+
+/* Scrollbar Styling - Subtle */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #E5E7EB;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D1D5DB;
+}
+
+/* Sandpack Overrides */
+.sp-wrapper,
+.sp-layout,
+.sp-stack,
+.sp-preview-container,
+.sp-preview-iframe {
+  height: 100% !important;
+  width: 100% !important;
+  max-height: none !important;
+  flex: 1 1 0% !important;
+}
+
+iframe {
+  height: 100% !important;
+}
+
+/* Editor Container Padding Override */
+.monaco-editor-container {
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
